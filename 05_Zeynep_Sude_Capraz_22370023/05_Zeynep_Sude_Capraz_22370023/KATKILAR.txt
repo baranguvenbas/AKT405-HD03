@@ -1,0 +1,21 @@
+HD03 — Bireysel Katkı Kayıtları
+
+Baran Güvenbaş (23370114)
+- risk_portfoyu.csv veri kalitesi, tekrar ve negatif maruziyet kontrolü
+- aktif 11.504 poliçelik evren için temizleme kaydı
+
+Turgut Akgül (21370133)
+- tarihsel sıklık/şiddet ve şirket risk görüşü
+- beklenen maliyet, P95/P99, finansman aşımı metrikleri
+
+Zeynep Açık (23370148)
+- R00–R06 tekliflerinin sözleşme katmanlarının uygulanması
+- KENDI_01 tasarımı, referans prim hesabı ve senaryo bazlı tahsilat
+
+Sezin Güneş (22370024)
+- ortak olay yoğunlaşması ve geniş afet analizi
+- bootstrap duyarlılığı ve kuyruk belirsizliği yorumları
+
+Zeynep Sude Çapraz (22370023)
+- yönetim raporu, görev paylaşımı, README ve teslim bütünlüğü
+- rapor/çıktı metrik tutarlılığı ve yeniden üretilebilirlik kontrolü
