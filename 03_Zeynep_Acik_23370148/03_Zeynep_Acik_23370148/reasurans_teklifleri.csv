@@ -1,0 +1,9 @@
+﻿teklif_id;katman_no;katman_turu;kapsam;devredilen_oran;saklama_payi_tl;katman_limiti_tl;yillik_limit_tl;program_primi_tl;aciklama
+R00;0;YOK;TUMU;;;;;0.00;Korumasız karşılaştırma
+R01;1;ORANSAL;TUMU;0.200000;;;;28777026.18;"Sıralı katmanlar; program bedeli tek kez ödenir"
+R02;1;RISK_XL;TUMU;;500000.00;5000000.00;50000000.00;27534483.84;"Sıralı katmanlar; program bedeli tek kez ödenir"
+R03;1;OLAY_XL;TUMU;;10000000.00;100000000.00;120000000.00;7153257.70;"Sıralı katmanlar; program bedeli tek kez ödenir"
+R04;1;OLAY_XL;TUMU;;20000000.00;80000000.00;100000000.00;5609687.72;"Sıralı katmanlar; program bedeli tek kez ödenir"
+R05;1;AGREGAT_XL;TUMU;;120000000.00;80000000.00;;9568990.72;"Sıralı katmanlar; program bedeli tek kez ödenir"
+R06;1;RISK_XL;TUMU;;1000000.00;5000000.00;40000000.00;16699648.88;"Sıralı katmanlar; program bedeli tek kez ödenir"
+R06;2;OLAY_XL;TUMU;;10000000.00;80000000.00;100000000.00;16699648.88;"Sıralı katmanlar; program bedeli tek kez ödenir"
