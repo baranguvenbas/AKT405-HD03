@@ -1,0 +1,6 @@
+kontrol;deger;karar
+risk_portfoyu_satir_sayisi;11562;Ham kayıt korunur.
+risk_portfoyu_benzersiz_police;11504;Aktif portföy evreni benzersiz police_id ile kurulur.
+tam_tekrar_satir;58;"Poliçe düzeyinde ilk kayıt tutulur; ham veri korunur."
+negatif_maruziyet_satiri;58;"Otomatik düzeltilmez; kaynak poliçe tarihleriyle uzlaştırılır."
+negatif_maruziyet_benzersiz_police;58;Maruziyet-temelli sıklık hesaplarında ayrı karar gerekir.

@@ -1,0 +1,9 @@
+metrik;deger;birim
+policeler_satir_sayisi;50250,000000;satır
+policeler_benzersiz_police;50000,000000;poliçe
+hasar_dosyasi_sayisi;15879,000000;dosya
+toplam_maruziyet;44356,648550;poliçe-yılı
+historik_hasar_sikligi;0,357985;dosya/poliçe-yılı
+pozitif_odeme_ortalama_nominal_tl;41920,128097;nominal TL
+pozitif_odeme_medyan_nominal_tl;11344,590000;nominal TL
+pozitif_tahmin_ortalama_nominal_tl;45021,582132;nominal TL
